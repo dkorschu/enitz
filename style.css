@@ -93,3 +93,8 @@ img {
     box-sizing: border-box;
   }
 }
+
+/* Hintergrund mit den Zeichnungen: mittig ausrichten */
+body {
+  background-position: center top;
+}
